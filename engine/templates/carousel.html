@@ -1,0 +1,99 @@
+<!doctype html>
+<html>
+<head>
+<meta charset="utf-8">
+<title>Micro carousel template</title>
+<style>
+@font-face{font-family:Inter;font-weight:400;src:url(../fonts/inter-latin-400-normal.woff2) format('woff2')}
+@font-face{font-family:Inter;font-weight:500;src:url(../fonts/inter-latin-500-normal.woff2) format('woff2')}
+@font-face{font-family:Inter;font-weight:600;src:url(../fonts/inter-latin-600-normal.woff2) format('woff2')}
+@font-face{font-family:Inter;font-weight:700;src:url(../fonts/inter-latin-700-normal.woff2) format('woff2')}
+@font-face{font-family:Inter;font-weight:800;src:url(../fonts/inter-latin-800-normal.woff2) format('woff2')}
+@font-face{font-family:Mono;font-weight:400;src:url(../fonts/jetbrains-mono-latin-400-normal.woff2) format('woff2')}
+@font-face{font-family:Mono;font-weight:500;src:url(../fonts/jetbrains-mono-latin-500-normal.woff2) format('woff2')}
+:root{
+  --bg:#0b0b10; --panel:#111118; --line:#26262f; --ink:#f4f2fb; --quiet:#a6a3b3; --dim:#6d6a7a;
+  --a1:#e2b9ff; --a2:#a78bfa; --a3:#7c3aed; --a4:#4f1dd8;
+  --W:1080px; --H:1350px;
+}
+*{box-sizing:border-box;margin:0;padding:0}
+body{background:#222;font-family:Inter,system-ui,sans-serif;color:var(--ink)}
+.slide{width:var(--W);height:var(--H);background:var(--bg);position:relative;overflow:hidden;padding:84px 84px 0;display:flex;flex-direction:column}
+.slide.reel{--H:1920px;padding-top:220px}
+.glow{position:absolute;inset:auto -200px -300px auto;width:900px;height:900px;border-radius:50%;background:radial-gradient(closest-side,rgba(124,58,237,.18),transparent);pointer-events:none}
+.head{display:flex;align-items:center;justify-content:space-between;height:60px}
+.brand{display:flex;align-items:center;gap:18px}
+.brand img{width:60px;height:60px;border-radius:14px}
+.brand b{display:block;font-size:26px;font-weight:700;letter-spacing:-.01em}
+.brand span{display:block;font-size:22px;color:var(--quiet);margin-top:2px}
+.tag{font-family:Mono;font-size:20px;letter-spacing:.14em;color:var(--quiet);border:1.5px solid var(--line);border-radius:999px;padding:10px 20px;text-transform:uppercase}
+.body{flex:1;display:flex;flex-direction:column;justify-content:center;gap:34px;padding-bottom:40px}
+.eyebrow{font-family:Mono;font-size:24px;font-weight:500;letter-spacing:.2em;text-transform:uppercase;color:var(--a2)}
+h1{font-size:112px;line-height:.98;font-weight:800;letter-spacing:-.045em}
+h2{font-size:76px;line-height:1.02;font-weight:800;letter-spacing:-.04em}
+h1 em,h2 em{font-style:normal;background:linear-gradient(90deg,var(--a1),var(--a2) 55%,var(--a3));-webkit-background-clip:text;background-clip:text;color:transparent}
+.sub{font-size:40px;line-height:1.4;color:var(--quiet);font-weight:400}
+.text{font-size:38px;line-height:1.45;color:#d9d6e4}
+.text b{color:var(--ink);font-weight:600}
+.num{align-self:flex-start;font-family:Mono;font-weight:500;font-size:34px;color:#fff;background:linear-gradient(135deg,var(--a2),var(--a4));border-radius:14px;padding:10px 20px}
+.cta{align-self:flex-start;display:flex;align-items:center;gap:18px;font-size:34px;font-weight:700;color:#fff;background:linear-gradient(90deg,#8b5cf6,var(--a4));border-radius:999px;padding:24px 40px}
+.code{background:var(--panel);border:1.5px solid var(--line);border-radius:22px;overflow:hidden}
+.code .bar{display:flex;align-items:center;gap:10px;padding:20px 24px;border-bottom:1.5px solid var(--line);font-family:Mono;font-size:22px;color:var(--quiet)}
+.code .bar i{width:14px;height:14px;border-radius:50%;background:#3a3550;display:inline-block}
+.code .bar i:first-child{background:var(--a2)}
+.code .bar span{margin-left:14px}
+.code pre{font-family:Mono;font-size:30px;line-height:1.6;padding:24px 30px;color:#e8e5f2;white-space:pre-wrap}
+.code pre .hl{color:var(--a1)}
+.list{display:flex;flex-direction:column;gap:22px}
+.item{display:flex;gap:26px;align-items:flex-start;border-top:1.5px solid var(--line);padding-top:22px}
+.item:first-child{border-top:0;padding-top:0}
+.item .k{font-family:Mono;font-size:28px;color:var(--a2);min-width:56px;padding-top:6px}
+.item .v{font-size:36px;line-height:1.35}
+.item .v small{display:block;font-size:28px;color:var(--quiet);margin-top:6px}
+.quote{font-size:58px;line-height:1.2;font-weight:700;letter-spacing:-.02em}
+.by{font-family:Mono;font-size:24px;color:var(--quiet)}
+.stat{font-size:200px;font-weight:800;letter-spacing:-.05em;line-height:.9}
+.note{font-size:26px;color:var(--dim);line-height:1.4}
+.foot{height:112px;border-top:1.5px solid var(--line);display:flex;align-items:center;justify-content:space-between;font-family:Mono;font-size:24px;color:var(--quiet)}
+.foot .swipe{color:var(--a2);letter-spacing:.12em}
+.foot .pg{color:var(--ink);letter-spacing:.1em}
+</style>
+</head>
+<body>
+<div id="root"></div>
+<script>
+// Spec arrives as window.SPEC = {tag, handle, format:'post'|'reel', slides:[...]} (set by the renderer).
+// Slide kinds: cover, point, list, quote, stat, code, end. Text fields accept <em>, <b> and <br> only.
+const esc = s => String(s ?? '');
+function head(spec){
+  return `<div class="head"><div class="brand"><img src="../assets/logo.png"><div><b>Micro</b><span>${esc(spec.handle||'@trymicro.io')}</span></div></div>${spec.tag?`<div class="tag">${esc(spec.tag)}</div>`:''}</div>`;
+}
+function code(c){
+  if(!c) return '';
+  return `<div class="code"><div class="bar"><i></i><i></i><i></i><span>${esc(c.title||'')}</span></div><pre>${(c.lines||[]).map(esc).join('\n')}</pre></div>`;
+}
+function body(s){
+  switch(s.kind){
+    case 'cover': return `${s.visual?code(s.visual):''}${s.eyebrow?`<div class="eyebrow">${s.eyebrow}</div>`:''}<h1>${s.title}</h1>${s.sub?`<p class="sub">${s.sub}</p>`:''}${s.cta?`<div class="cta">${s.cta} <span>→</span></div>`:''}`;
+    case 'point': return `${s.num?`<div class="num">${s.num}</div>`:''}<h2>${s.title}</h2>${s.text?`<p class="text">${s.text}</p>`:''}${code(s.code)}${s.note?`<p class="note">${s.note}</p>`:''}`;
+    case 'list': return `${s.eyebrow?`<div class="eyebrow">${s.eyebrow}</div>`:''}<h2>${s.title}</h2><div class="list">${(s.items||[]).map((it,i)=>`<div class="item"><div class="k">${it.k||String(i+1).padStart(2,'0')}</div><div class="v">${it.v}${it.sub?`<small>${it.sub}</small>`:''}</div></div>`).join('')}</div>${s.note?`<p class="note">${s.note}</p>`:''}`;
+    case 'quote': return `<p class="quote">“${s.quote}”</p>${s.by?`<p class="by">— ${s.by}</p>`:''}${s.note?`<p class="note">${s.note}</p>`:''}`;
+    case 'stat': return `${s.eyebrow?`<div class="eyebrow">${s.eyebrow}</div>`:''}<div class="stat"><h1><em>${s.stat}</em></h1></div><h2>${s.title}</h2>${s.text?`<p class="text">${s.text}</p>`:''}${s.note?`<p class="note">${s.note}</p>`:''}`;
+    case 'code': return `<h2>${s.title}</h2>${code(s.code)}${s.text?`<p class="text">${s.text}</p>`:''}`;
+    case 'end': return `${s.eyebrow?`<div class="eyebrow">${s.eyebrow}</div>`:''}<h2>${s.title}</h2>${s.text?`<p class="text">${s.text}</p>`:''}${s.cta?`<div class="cta">${s.cta} <span>→</span></div>`:''}${s.note?`<p class="note">${s.note}</p>`:''}`;
+  }
+  return '';
+}
+function render(spec){
+  const n = spec.slides.length;
+  document.getElementById('root').innerHTML = spec.slides.map((s,i)=>`
+  <section class="slide ${spec.format==='reel'?'reel':''}" id="s${i+1}"><div class="glow"></div>
+    ${head(spec)}<div class="body">${body(s)}</div>
+    <div class="foot"><span>${esc(spec.handle||'@trymicro.io')}</span>${i===0&&spec.format!=='reel'?'<span class="swipe">SWIPE →</span>':'<span></span>'}<span class="pg">${spec.format==='reel'?'':`${i+1} / ${n}`}</span></div>
+  </section>`).join('');
+}
+if (window.SPEC) render(window.SPEC);
+window.renderSpec = render;
+</script>
+</body>
+</html>

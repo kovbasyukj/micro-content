@@ -1,0 +1,17 @@
+{
+  "tag": "PLAYBOOK",
+  "format": "post",
+  "slides": [
+    {"kind": "cover", "eyebrow": "Example · not a real post", "title": "Your agent needs <em>5 APIs.</em> You need 1 account.", "sub": "How solo devs skip the signup-key-billing loop.", "cta": "Save this for your next build",
+     "visual": {"title": "agent.yaml", "lines": ["tools:", "  - search      <span class=\"hl\"># signup, key, plan</span>", "  - seo_data    <span class=\"hl\"># signup, key, plan</span>", "  - scraper     <span class=\"hl\"># signup, key, plan</span>"]}},
+    {"kind": "point", "num": "01", "title": "The <em>hidden tax</em> on agent projects", "text": "Every tool means a new account, a new key and a new minimum plan, before your agent runs once.",
+     "code": {"title": "the usual week-one", "lines": ["5 signups   →  5 keys", "5 plans     →  5 bills"]}},
+    {"kind": "list", "title": "What to check before you add a tool", "items": [{"v": "Per-call price", "sub": "Not just the monthly minimum"}, {"v": "Rate limits", "sub": "Can a loop of 50 calls finish?"}, {"v": "Output shape", "sub": "JSON your agent can parse"}]},
+    {"kind": "stat", "eyebrow": "Example number", "stat": "$0.001", "title": "a search call, paid per use", "note": "Illustrative only. Real posts cite a source in the row."},
+    {"kind": "end", "title": "Build the agent, <em>not the plumbing.</em>", "text": "One useful repo, skill or playbook for builders, every day.", "cta": "Follow @trymicro.io"}
+  ],
+  "variants": {
+    "ig": {"replace_last": {"kind": "end", "title": "Build the agent, <em>not the plumbing.</em>", "text": "One useful repo, skill or playbook for builders, every day.", "cta": "Follow + save this"}},
+    "tt": {"replace_last": {"kind": "end", "title": "Build the agent, <em>not the plumbing.</em>", "text": "One useful repo, skill or playbook for builders, every day.", "cta": "Follow for more"}}
+  }
+}
