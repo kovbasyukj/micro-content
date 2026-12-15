@@ -1,0 +1,17 @@
+{
+  "tag": "AGENT OPS",
+  "format": "reel",
+  "slides": [
+    {"kind": "cover", "eyebrow": "GPT-6.3 Astra · Dec 11", "title": "Your agent can run for <em>24 hours</em> now.", "sub": "Who's watching the bill?"},
+    {"kind": "quote", "quote": "...can work independently for hours, sometimes for more than a day.", "by": "OpenAI, introducing GPT-6.3 Astra", "note": "Persistent mode, in Codex and the Responses API."},
+    {"kind": "code", "title": "Every tool call is a <em>paid call.</em>", "code": {"title": "overnight run · illustrative", "lines": ["02:14  search_web     ok", "02:15  scrape_page    ok", "03:02  scrape_page    retry", "03:02  scrape_page    retry", "03:03  scrape_page    retry", "...    nobody's watching"]}, "text": "A retry loop at 3 AM bills the same as one at 3 PM. You just find out later."},
+    {"kind": "point", "num": "01", "title": "Cap it per <em>run.</em>", "text": "A hard dollar limit. When the run hits it, it stops and reports. No retries, no asking for more."},
+    {"kind": "point", "num": "02", "title": "Cap it per <em>tool.</em>", "text": "Set a max cost on every paid call before it runs. Then log what it actually charged."},
+    {"kind": "point", "num": "03", "title": "Cap it per <em>day.</em>", "text": "The run cap stops one bad run. The daily cap stops ten of them. Alert at 50%."},
+    {"kind": "end", "title": "Set the caps <em>before</em> you go to sleep.", "text": "Notes on running agents without surprise bills.", "cta": "Follow @trymicro.io"}
+  ],
+  "variants": {
+    "ig": {"replace_last": {"kind": "end", "title": "Set the caps <em>before</em> you go to sleep.", "text": "Notes on running agents without surprise bills.", "cta": "Save this + follow"}},
+    "tt": {"replace_last": {"kind": "end", "title": "Set the caps <em>before</em> you go to sleep.", "text": "Notes on running agents without surprise bills.", "cta": "Follow for more"}}
+  }
+}
