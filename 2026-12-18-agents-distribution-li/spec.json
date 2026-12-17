@@ -1,0 +1,13 @@
+{
+  "tag": "DISTRIBUTION",
+  "format": "post",
+  "slides": [
+    {"kind": "cover", "eyebrow": "Real numbers · self-reported", "title": "A $34 API hit <em>$8,675 MRR</em> in 8 months.", "sub": "The founder's surprise: AI agents now send a real chunk of his signups."},
+    {"kind": "list", "eyebrow": "PostPeer · MRR by month", "title": "The curve, <em>as posted</em>", "items": [{"k": "APR", "v": "$34"}, {"k": "MAY", "v": "~$400"}, {"k": "JUN", "v": "~$1,300"}, {"k": "JUL", "v": "~$2,000"}, {"k": "DEC", "v": "$8,675", "sub": "from 215 active subscriptions"}], "note": "Self-reported by u/Jonathan_Geiger, founder of PostPeer, on r/SaaS (Dec 10)."},
+    {"kind": "quote", "quote": "Making it work for AI agents early (MCP + agent skills). Agents now bring a real chunk of signups", "by": "u/Jonathan_Geiger, PostPeer", "note": "From his \"what worked\" list. He gives no percentage."},
+    {"kind": "point", "num": "01", "title": "Ship an <em>MCP server.</em>", "text": "It puts your product in the agent's tool list. Your tool descriptions become sales copy, and the reader is a model.", "code": {"title": "write for the model", "lines": ["schedule_post    <span class=\"hl\"># named after the job</span>", "when to use it   <span class=\"hl\"># in the description</span>", "errors           <span class=\"hl\"># say what to do next</span>"]}},
+    {"kind": "point", "num": "02", "title": "Publish a <em>skill.</em>", "text": "A short instruction file that teaches an agent a job, with your tool as one step.<br><br>Make it useful even to people who never pay you. That's how it gets installed and shared."},
+    {"kind": "point", "num": "03", "title": "Write the pages <em>LLMs cite.</em>", "text": "Comparison and alternative pages, plus docs that answer one question per page.<br><br>In his words, they <b>\"rank on google AND chatgpt/perplexity recommend them\"</b>."},
+    {"kind": "end", "eyebrow": "04 · Measure it", "title": "Ask every signup: <em>did an AI send you?</em>", "text": "Add \"an AI assistant (ChatGPT, Claude, Perplexity)\" to your how-did-you-hear field. If it reads zero, agents can't find you yet.", "cta": "Follow Micro for more"}
+  ]
+}
