@@ -1,0 +1,20 @@
+{
+  "tag": "CHEAT SHEET",
+  "format": "post",
+  "slides": [
+    {"kind": "cover", "eyebrow": "Claude · which one, when", "title": "Chat, Project, Skill or Claude Code? Most people pick <em>wrong.</em>", "sub": "A one-page rule for which part of Claude to open."},
+    {"kind": "quote", "quote": "Projects say 'here's what you need to know.' Skills say 'here's how to do things.'", "by": "Anthropic, “Skills explained” (claude.com)", "note": "That one line sorts most of it."},
+    {"kind": "list", "title": "The rule, in <em>4 lines</em>", "items": [{"v": "Chat", "sub": "One-off asks"}, {"v": "Project", "sub": "Context you keep coming back to"}, {"v": "Skill", "sub": "A method you repeat"}, {"v": "Claude Code", "sub": "Work that lives in your files"}]},
+    {"kind": "point", "num": "01", "title": "Use Chat for <em>one-offs.</em>", "text": "Anthropic calls prompts “ephemeral, conversational, and reactive.” <b>Good for:</b> a quick question, one email rewrite, a single brainstorm."},
+    {"kind": "point", "num": "02", "title": "Use a Project when the context <em>repeats.</em>", "text": "“Self-contained workspaces with their own chat histories and knowledge bases.” <b>Good for:</b> one client's docs every week, your pitch deck and metrics."},
+    {"kind": "point", "num": "03", "title": "Use a Skill when the <em>method</em> repeats.", "text": "Anthropic: if you type “the same prompt repeatedly across multiple conversations, it's time to create a Skill.” <b>Good for:</b> a launch checklist, your review rules."},
+    {"kind": "point", "num": "04", "title": "Use Claude Code when the work lives in <em>files.</em>", "text": "A repo, a folder of scripts, anything that needs commands run. <b>Good for:</b> fixing a failing test, changing 20 files at once."},
+    {"kind": "point", "num": "+1", "title": "And MCP? That's for <em>data.</em>", "text": "“MCP connects Claude to data; Skills teach Claude what to do with that data.” A Skill can't fetch what Claude can't reach."},
+    {"kind": "code", "title": "3 questions. <em>One answer.</em>", "code": {"title": "which-claude.txt", "lines": ["Does it live in a repo or files?", "  yes → <span class=\"hl\">Claude Code</span>", "Will you repeat the method?", "  yes → <span class=\"hl\">Skill</span>", "Will you reuse the same docs?", "  yes → <span class=\"hl\">Project</span>", "None of the above → <span class=\"hl\">Chat</span>"]}},
+    {"kind": "end", "title": "Pick the tool, <em>then</em> write the prompt.", "text": "Quotes: Anthropic, “Skills explained”, claude.com.", "cta": "Follow @trymicro.io"}
+  ],
+  "variants": {
+    "ig": {"replace_last": {"kind": "end", "title": "Pick the tool, <em>then</em> write the prompt.", "text": "Quotes: Anthropic, “Skills explained”, claude.com.", "cta": "Save this + follow"}},
+    "tt": {"replace_last": {"kind": "end", "title": "Pick the tool, <em>then</em> write the prompt.", "text": "Quotes: Anthropic, “Skills explained”, claude.com.", "cta": "Follow for more"}}
+  }
+}

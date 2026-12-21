@@ -39,7 +39,7 @@ def main():
         last = f"x{i}"
     fc = ";".join(filters + chain)
     cmd = ["ffmpeg", "-y", *inputs, "-i", str(vo), "-filter_complex", fc, "-map", f"[{last}]", "-map", f"{len(frames)}:a",
-           "-c:v", "libx264", "-preset", "veryfast", "-crf", "20", "-c:a", "aac", "-b:a", "160k", "-shortest", "-movflags", "+faststart", str(out)]
+           "-c:v", "libx264", "-preset", "veryfast", "-crf", "20", "-pix_fmt", "yuv420p", "-c:a", "aac", "-b:a", "160k", "-shortest", "-movflags", "+faststart", str(out)]
     subprocess.run(cmd, check=True)
     print("wrote", out, f"{dur(out):.1f}s")
 

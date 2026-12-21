@@ -1,0 +1,10 @@
+{
+  "tag": "LAUNCH · DEC 25",
+  "format": "reel",
+  "slides": [
+    {"kind": "cover", "eyebrow": "Me, this week", "title": "We're relaunching on Product Hunt on <em>Christmas Day.</em>", "sub": "You like that?"},
+    {"kind": "cover", "eyebrow": "Every Product Hunt launch guide", "title": "Launch Tuesday to <em>Thursday.</em>", "sub": "So, Christmas?"},
+    {"kind": "stat", "eyebrow": "Every launch guide", "stat": "Not really.", "title": "", "note": ""},
+    {"kind": "end", "title": "Dec 25. We're doing it <em>anyway.</em>", "text": "Micro relaunches on Product Hunt.", "cta": "Follow to see launch day"}
+  ]
+}
