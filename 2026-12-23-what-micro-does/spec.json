@@ -1,0 +1,20 @@
+{
+  "tag": "WHAT MICRO DOES",
+  "format": "post",
+  "slides": [
+    {"kind": "cover", "eyebrow": "Micro · before Dec 25", "title": "Your agent doesn't need 5 API keys. It needs <em>one account.</em>", "sub": "What Micro does, in plain words.",
+     "visual": {"title": "agent.yaml", "lines": ["tools:", "  - search      <span class=\"hl\"># signup, key, plan</span>", "  - seo_data    <span class=\"hl\"># signup, key, plan</span>", "  - scraper     <span class=\"hl\"># signup, key, plan</span>"]}},
+    {"kind": "point", "num": "01", "title": "The <em>pain</em>", "text": "Every agent workflow needs 3–5 data APIs. Each one has its own signup, key, minimum plan and bill, before your agent runs once.",
+     "code": {"title": "week one, the usual way", "lines": ["5 signups   →  5 keys", "5 plans     →  5 bills"]}},
+    {"kind": "point", "num": "02", "title": "What Micro <em>is</em>", "text": "One prepaid account and one MCP connection.<br><br>Your agent calls paid APIs through it: search, SEO data, social scrapers and more. No account, key or subscription per provider."},
+    {"kind": "point", "num": "03", "title": "How a call <em>works</em>", "text": "The agent finds a tool, sees its price, sets a max and runs it. The cost comes out of one balance.",
+     "code": {"title": "a real call from our own agent, Dec 22", "lines": ["find:    reddit post comments", "price:   <span class=\"hl\">$0.0009</span> per call", "max set: $0.002", "charged: <span class=\"hl\">$0.0009</span>"]}},
+    {"kind": "list", "title": "Who it's <em>for</em>", "items": [{"v": "Indie and solo devs", "sub": "whose agents call paid data APIs"}, {"v": "SaaS founders", "sub": "adding agent features"}, {"v": "AI-automation builders", "sub": "chaining several providers"}]},
+    {"kind": "list", "title": "Who it's <em>not</em> for", "items": [{"v": "Agents that only call an LLM", "sub": "No paid data APIs, no need"}, {"v": "Teams with provider contracts", "sub": "Already have a key and a deal for each"}]},
+    {"kind": "end", "eyebrow": "Dec 25 · Product Hunt", "title": "We relaunch <em>on Christmas Day.</em>", "text": "Come tell us what's broken.", "cta": "Follow @trymicro.io"}
+  ],
+  "variants": {
+    "ig": {"replace_last": {"kind": "end", "eyebrow": "Dec 25 · Product Hunt", "title": "We relaunch <em>on Christmas Day.</em>", "text": "Come tell us what's broken. Link in the first comment.", "cta": "Follow for launch day"}},
+    "tt": {"replace_last": {"kind": "end", "eyebrow": "Dec 25 · Product Hunt", "title": "We relaunch <em>on Christmas Day.</em>", "text": "Come tell us what's broken.", "cta": "Follow for launch day"}}
+  }
+}
