@@ -1,0 +1,20 @@
+{
+  "tag": "FIRST 1,000",
+  "format": "post",
+  "slides": [
+    {"kind": "cover", "eyebrow": "r/SaaS · one question", "title": "12 founders told r/SaaS what got them their first <em>1,000 customers.</em>", "sub": "I counted every first-hand answer."},
+    {"kind": "point", "num": "HOW", "title": "How I <em>counted</em>", "text": "Thread: “What actually got you your first 1000 customers?” (r/SaaS, Sep). 80 of ~130 comments loaded. <b>12 people answered from their own experience.</b> Advice-only replies don't count. One founder can count twice."},
+    {"kind": "list", "title": "The tally, <em>by mentions</em>", "items": [{"k": "5", "v": "SEO", "sub": "incl. AI SEO / GEO"}, {"k": "3", "v": "Cold email and outreach"}, {"k": "2", "v": "LinkedIn, one-to-one"}, {"k": "2", "v": "Niche communities"}, {"k": "2", "v": "Paid ads"}, {"k": "2", "v": "Network and referrals"}, {"k": "1", "v": "YouTube · affiliate launch", "sub": "1 each"}]},
+    {"kind": "point", "num": "#1 · 5 of 12", "title": "<em>SEO</em> won.", "text": "“Got 8k mainly from SEO.” <b>u/Kritnc</b>", "note": "The catch: “Solely focusing on SEO but the growth is slower.” u/Ishini_Avindya"},
+    {"kind": "point", "num": "#2 · 3 of 12", "title": "Cold email, but <em>one to one.</em>", "text": "“Cold email only worked as plain-text 1:1, not promo blasts.” <b>u/Suitable-Ad5348</b>"},
+    {"kind": "point", "num": "2 of 12", "title": "LinkedIn, <em>without the pitch.</em>", "text": "“only bringing up my product when it actually made sense” <b>u/thiagovalentim</b>", "note": "The other one called it “super targeted.” u/alpha_merge"},
+    {"kind": "point", "num": "2 of 12", "title": "One niche community, <em>for weeks.</em>", "text": "u/Suitable-Ad5348 answered the same question in one niche group for weeks. u/thiagovalentim got one product to about 1,000 users through communities."},
+    {"kind": "point", "num": "2 of 12", "title": "Paid ads came <em>second.</em>", "text": "“Ads scaled later.” <b>u/Suitable-Ad5348</b>", "note": "u/barometerboy bought text ads in newsletters, after the first customers."},
+    {"kind": "stat", "eyebrow": "Credited by nobody", "stat": "0", "title": "Product Hunt, X, TikTok, Instagram or posting on Reddit.", "note": "In the 80 comments that loaded."},
+    {"kind": "end", "title": "First 10 and first 1,000 are <em>different problems.</em>", "text": "“First 10 is about manually finding people who have the pain.” u/Fit_Dealer_7422<br><br>One thread, self-reported, 12 answers.", "cta": "Follow @trymicro.io"}
+  ],
+  "variants": {
+    "ig": {"replace_last": {"kind": "end", "title": "First 10 and first 1,000 are <em>different problems.</em>", "text": "“First 10 is about manually finding people who have the pain.” u/Fit_Dealer_7422<br><br>One thread, self-reported, 12 answers.", "cta": "Save this + follow"}},
+    "tt": {"replace_last": {"kind": "end", "title": "First 10 and first 1,000 are <em>different problems.</em>", "text": "“First 10 is about manually finding people who have the pain.” u/Fit_Dealer_7422<br><br>One thread, self-reported, 12 answers.", "cta": "Follow for more"}}
+  }
+}

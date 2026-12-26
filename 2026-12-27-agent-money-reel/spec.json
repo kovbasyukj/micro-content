@@ -1,0 +1,13 @@
+{
+  "tag": "AGENT BILLS",
+  "format": "reel",
+  "slides": [
+    {"kind": "cover", "eyebrow": "Your agent, end of the month", "title": "Where did all your agent's <em>money</em> go?", "sub": ""},
+    {"kind": "stat", "eyebrow": "Tap 1", "stat": "Search API", "title": "Its own signup. Its own bill.", "note": ""},
+    {"kind": "stat", "eyebrow": "Tap 2", "stat": "Scraper", "title": "Another key. Another plan.", "note": ""},
+    {"kind": "stat", "eyebrow": "Tap 3", "stat": "SEO data", "title": "Another minimum. Another bill.", "note": ""},
+    {"kind": "stat", "eyebrow": "Tap 4", "stat": "Social data", "title": "Another signup. Another key.", "note": ""},
+    {"kind": "stat", "eyebrow": "Tap 5", "stat": "The model", "title": "And the tokens on top.", "note": ""},
+    {"kind": "end", "title": "5 APIs. 5 bills. <em>1 agent.</em>", "text": "Micro: one prepaid account and one MCP connection for all of them.", "cta": "Follow for more"}
+  ]
+}
